@@ -1,0 +1,7 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Run by meta's self-renovate.yml. Updates npm dependencies and mise.toml tools; with no CI, automerge-eligible PRs stay open for review.",
+  "extends": [
+    "github>charliie-dev/meta:renovate-preset"
+  ]
+}
