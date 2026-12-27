@@ -41,14 +41,14 @@ for w in 400 700; do cp "node_modules/@fontsource/jetbrains-mono/files/jetbrains
 description = "Lint the demo composition and audit its layout, motion and contrast"
 depends = ["demo:assets"]
 env = { HYPERFRAMES_NO_TELEMETRY = "1" }
-tools = { "conda:ffmpeg" = "8.1.2" }
+tools = { "conda:ffmpeg" = "9.1.0" }
 run = "nub exec hyperframes check demo"
 
 [tasks."demo:snapshot"]
 description = "Capture still frames of the demo into demo/snapshots: mise run demo:snapshot 2,9,14"
 depends = ["demo:assets"]
 env = { HYPERFRAMES_NO_TELEMETRY = "1" }
-tools = { "conda:ffmpeg" = "8.1.2" }
+tools = { "conda:ffmpeg" = "9.1.0" }
 usage = 'arg "<times>" help="Comma-separated seconds"'
 run = "nub exec hyperframes snapshot demo --at ${usage_times?}"
 
@@ -56,5 +56,5 @@ run = "nub exec hyperframes snapshot demo --at ${usage_times?}"
 description = "Render the demo video to demo/renders/vencord-mcp.mp4"
 depends = ["demo:assets"]
 env = { HYPERFRAMES_NO_TELEMETRY = "1" }
-tools = { "conda:ffmpeg" = "8.1.2" }
+tools = { "conda:ffmpeg" = "9.1.0" }
 run = "nub exec hyperframes render demo --output demo/renders/vencord-mcp.mp4"
