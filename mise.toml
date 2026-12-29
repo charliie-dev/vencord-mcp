@@ -2,7 +2,7 @@
 # stripping, >= 23.6) and runs package.json scripts (`nub run test`). mise only carries nub and the
 # deploy glue that reaches into the Vencord checkout.
 [tools]
-nub = "0.9.6"
+nub = "0.11.9"
 
 [env]
 # Vencord source checkout that Vesktop loads (Vesktop settings -> Vencord Location = <this>/dist).
