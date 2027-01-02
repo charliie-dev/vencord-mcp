@@ -101,7 +101,7 @@ the servers, persons and IDs in the video are mock data.
 If the first render gives the error `FFmpeg cannot start`, examine ffmpeg. Then render again.
 
 ```bash
-HYPERFRAMES_NO_TELEMETRY=1 mise x conda:ffmpeg@8.1.2 -- nub exec hyperframes doctor
+HYPERFRAMES_NO_TELEMETRY=1 mise x conda:ffmpeg@9.1.0 -- nub exec hyperframes doctor
 ```
 
 ### Replace the video
@@ -117,7 +117,8 @@ HYPERFRAMES_NO_TELEMETRY=1 mise x conda:ffmpeg@8.1.2 -- nub exec hyperframes doc
 4. Do `mise run demo:render`. With `ffprobe`, examine the size, the frame rate, the number of
    frames, the duration and the file size. The file must be smaller than 10 MB for GitHub.
 5. Format the page with prettier and render again. With the `psnr` filter of ffmpeg, compare the
-   new video with the previous video. The result must be `inf`.
+   new video with the previous video. Render both videos with the same ffmpeg version. The result
+   must be `inf`.
 6. On github.com, edit `README.md` and drag the MP4 file into the editor. GitHub uploads the file
    and adds its `user-attachments` URL. Replace the old URL with the new URL. Keep the URL on its
    own line.
