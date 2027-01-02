@@ -10,7 +10,7 @@
   "devEngines": {
     "packageManager": {
       "name": "nub",
-      "version": "^0.9.6",
+      "version": "^0.11.9",
       "onFail": "ignore"
     }
   },
